@@ -1,0 +1,21 @@
+[
+  {
+    "role": "Software Engineer Intern",
+    "organisation": "Mirosoft",
+    "startDate": "June, 2025",
+    "endDate": "Aug, 2025",
+    "experiences": ["Worked in Windows Empower Team", "Developed new feature for Windows Screen Reader - Narrator"],
+    "imageSrc": "history/microsoft.png"
+  },
+  {
+    "role": "Independent Contributor",
+    "organisation": "Shipd (Datacurve by Y Combinator)",
+    "startDate": "Oct, 2024",
+    "endDate": "December, 2024",
+    "experiences": [
+      "Worked on curating data for AI models",
+      "Test and Debug softwares used for data curation"
+    ],
+    "imageSrc": "history/shipd.png"
+  }
+]
